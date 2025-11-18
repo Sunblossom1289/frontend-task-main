@@ -1,0 +1,14 @@
+:root {
+  --surface: #ffffff;
+  --surface-muted: #f7f7fa;
+  --border: #e1e1e8;
+  --text: #1f1f28;
+  --text-muted: #5a5a6b;
+  --primary: #2f6fed;
+  --primary-dark: #1c4db5;
+  --success: #16794c;
+  --danger: #b3261e;
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI',
+    sans-serif;
+}
+
